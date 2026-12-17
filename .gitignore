@@ -1,0 +1,15 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Fichiers Python temporaires
+__pycache__/
+*.py[cod]
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Configuration des éditeurs
+.vscode/
+.idea/
